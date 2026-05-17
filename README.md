@@ -1,4 +1,4 @@
-#LSTM Sequence Model Architecture
+# LSTM Sequence Model Architecture
 Customer support messages are first preprocessed and converted into padded numerical sequences using tokenization. These fixed-length input sequences are then passed into the LSTM-based sequence model for sentiment classification.
 
 ## 1. Input Sequence
