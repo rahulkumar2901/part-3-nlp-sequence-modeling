@@ -1,0 +1,40 @@
+Sample 1
+Actual Sentiment: positive
+Predicted Sentiment: neutral
+
+Sample 2
+Actual Sentiment: positive
+Predicted Sentiment: neutral
+
+Sample 3
+Actual Sentiment: negative
+Predicted Sentiment: neutral
+
+Sample 4
+Actual Sentiment: negative
+Predicted Sentiment: neutral
+
+Sample 5
+Actual Sentiment: positive
+Predicted Sentiment: neutral
+
+Sample 6
+Actual Sentiment: neutral
+Predicted Sentiment: neutral
+
+Sample 7
+Actual Sentiment: positive
+Predicted Sentiment: neutral
+
+Sample 8
+Actual Sentiment: positive
+Predicted Sentiment: neutral
+
+Sample 9
+Actual Sentiment: neutral
+Predicted Sentiment: neutral
+
+Sample 10
+Actual Sentiment: neutral
+Predicted Sentiment: neutral
+
